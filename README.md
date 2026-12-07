@@ -1,0 +1,5 @@
+NO AI 
+NO GOOGLE AI
+
+NO A..I..
+
